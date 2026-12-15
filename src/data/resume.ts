@@ -173,6 +173,7 @@ export const resume: Resume = {
     { name: "ERP Application", company: "Ixbase Incorporated", tech: ["Vue.js", "Laravel API"], description: "Vue.js front end over a Laravel API with third-party integrations." },
     { name: "Voucher App & Corporate Website", company: "1ISA Digital", tech: ["Laravel", "HTML/CSS", "JavaScript"], description: "Voucher application and corporate website, planning through deployment." },
     { name: "Bidding Site", company: "Kalypsotech", tech: ["Laravel", "jQuery"], description: "Bidding website, deployed to production." },
+    { name: "WordPress Website", company: "Creative Logik", tech: ["WordPress", "HTML/CSS", "JavaScript"], description: "Front-end WordPress website development, converting mockups into a working web presence." },
   ],
   education: {
     degree: "Bachelor of Science in Information Technology",
