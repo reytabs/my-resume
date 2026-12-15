@@ -101,6 +101,7 @@ export const resume: Resume = {
         "Helped develop divisional standards for technology use.",
         "Work within an Agile development process",
         "Used AI coding assistants and agentic tools to speed up delivery, write tests, debug issues, and refactor code.",
+        "Managed code in Git and set up CI/CD pipelines that automatically build, test, and deploy applications on every repository update.",
       ],
     },
     {
