@@ -100,6 +100,7 @@ export const resume: Resume = {
         "Participated in software field testing, debugging and troubleshooting; acted as code reviewer.",
         "Helped develop divisional standards for technology use.",
         "Work within an Agile development process",
+        "Used AI coding assistants and agentic tools to speed up delivery, write tests, debug issues, and refactor code.",
       ],
     },
     {
