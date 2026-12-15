@@ -82,7 +82,7 @@ export const resume: Resume = {
       title: "Mobile & TV",
       skills: ["React Native", "Apache Cordova", "Amazon Fire TV", "Roku TV", "Apple TV", "Publishing apps (Google Play & App Store)"],
     },
-    { title: "Workflow", skills: ["GitHub / Bitbucket", "Agile (Jira Kanban)", "CI/CD Pipelines", "Docker", "Kubernetes"] },
+    { title: "Workflow", skills: ["GitHub / GitLab / Bitbucket", "Agile (Jira Kanban)", "CI/CD Pipelines", "Docker", "Kubernetes"] },
     { title: "AI", skills: ["AI Agents & Workflows", "LLMs"] },
   ],
   jobs: [
