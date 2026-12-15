@@ -9,7 +9,7 @@ export function Skills() {
         <Reveal>
           <SectionHeading label="Skills" title="The toolbox." />
         </Reveal>
-        <div className="grid grid-cols-[repeat(auto-fill,minmax(250px,1fr))] gap-5">
+        <div className="grid grid-cols-[repeat(auto-fill,minmax(190px,1fr))] gap-5">
           {resume.skillGroups.map((g) => (
             <Reveal
               key={g.title}
