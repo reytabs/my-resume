@@ -99,6 +99,7 @@ export const resume: Resume = {
         "Collaborated on all stages of the systems development lifecycle, from requirement gathering to production releases.",
         "Participated in software field testing, debugging and troubleshooting; acted as code reviewer.",
         "Helped develop divisional standards for technology use.",
+        "Work within an Agile development process",
       ],
     },
     {
