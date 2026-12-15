@@ -46,17 +46,17 @@ export const resume: Resume = {
   name: "Kevin Rey Tabada",
   firstName: "Kevin",
   initials: "KT",
-  title: "Full Stack PHP Developer",
+  title: "AI-Assisted Software Developer",
   location: "Compostela, Cebu, Philippines",
   email: "reytabs1993@gmail.com",
   github: "https://github.com/reytabs93",
   siteDescription:
-    "Portfolio of Kevin Rey Tabada, a full stack PHP developer with 10 years of experience in Laravel, Vue.js, React and mobile & TV apps.",
+    "Portfolio of Kevin Rey Tabada, an AI-Assisted Software Developer and full stack PHP developer with 10 years of experience in Laravel, Vue.js, React and mobile & TV apps.",
   heroHeadline: ["Hi, I'm Kevin.", "I build full stack apps."],
   heroSubline:
-    "Full Stack PHP Developer with 10 years of experience across Laravel, Vue.js, React and mobile & TV apps.",
+    "AI-Assisted Software Developer and Full Stack PHP Developer with 10 years of experience across Laravel, Vue.js, React and mobile & TV apps.",
   summary:
-    "Well-qualified full stack developer familiar with a wide range of programming utilities and languages. Knowledgeable of backend and frontend development requirements. Handles any part of the process with ease. Collaborative team player with excellent technical abilities offering 10 years of related experience.",
+    "Well-qualified full stack developer familiar with a wide range of programming utilities and languages. Knowledgeable of backend and frontend development requirements. Handles any part of the process with ease. Collaborative team player with excellent technical abilities offering 10 years of related experience. Uses AI-assisted tools as part of the development workflow.",
   aboutHeading: "Backend to frontend, handled with ease.",
   facts: [
     { value: "10 years", label: "of related experience" },
