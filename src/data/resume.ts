@@ -54,7 +54,7 @@ export const resume: Resume = {
     "Portfolio of Kevin Rey Tabada, an AI-Assisted Software Developer and full stack PHP developer with 10 years of experience in Laravel, Vue.js, React and mobile & TV apps.",
   heroHeadline: ["Hi, I'm Kevin.", "I build full stack apps."],
   heroSubline:
-    "I turn complex ideas into fast, reliable products — 10 years of shipping Laravel, Vue.js and React apps across web, mobile and TV, now supercharged with AI.",
+    "I turn complex ideas into fast, reliable products — 10 years of building scalable software that solves real business problems, now supercharged with AI.",
   summary:
     "Well-qualified full stack developer familiar with a wide range of programming utilities and languages. Knowledgeable of backend and frontend development requirements. Handles any part of the process with ease. Collaborative team player with excellent technical abilities offering 10 years of related experience. Uses AI-assisted tools as part of the development workflow.",
   aboutHeading: "Backend to frontend, handled with ease.",
