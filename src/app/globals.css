@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), sans-serif;
+  --color-ink: #14112b;
+  --color-mute: #5d5a7a;
+  --color-paper: #f6f4ff;
+  --color-brand-1: #6d28d9;
+  --color-brand-2: #ec4899;
+  --color-brand-3: #f59e0b;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 68px;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.bg-brand {
+  background-image: linear-gradient(120deg, #6d28d9, #ec4899 60%, #f59e0b);
+}
+
+.text-brand {
+  background-image: linear-gradient(120deg, #6d28d9, #ec4899 60%, #f59e0b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-brand-light {
+  background-image: linear-gradient(90deg, #f9a8d4, #fcd34d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.avatar-morph {
+  animation: morph 9s ease-in-out infinite;
+}
+
+@keyframes morph {
+  50% {
+    border-radius: 55% 45% 40% 60% / 55% 60% 40% 45%;
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.7s,
+    transform 0.7s;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .avatar-morph {
+    animation: none;
+  }
+}

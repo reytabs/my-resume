@@ -1,0 +1,179 @@
+export interface SkillGroup {
+  title: string;
+  skills: string[];
+}
+
+export interface Job {
+  company: string;
+  role: string;
+  /** Employment type as written on the resume, e.g. "Remote · Part Time". */
+  type: string;
+  start: string;
+  end: string;
+  highlights: string[];
+}
+
+export interface Project {
+  name: string;
+  company: string;
+  description: string;
+  tech: string[];
+}
+
+export interface Resume {
+  name: string;
+  firstName: string;
+  initials: string;
+  title: string;
+  location: string;
+  email: string;
+  github: string;
+  siteDescription: string;
+  heroHeadline: [string, string];
+  heroSubline: string;
+  summary: string;
+  aboutHeading: string;
+  facts: { value: string; label: string }[];
+  competencies: string[];
+  skillGroups: SkillGroup[];
+  jobs: Job[];
+  projects: Project[];
+  education: { degree: string; school: string; years: string };
+  copyrightYear: number;
+}
+
+export const resume: Resume = {
+  name: "Kevin Rey Tabada",
+  firstName: "Kevin",
+  initials: "KT",
+  title: "Full Stack PHP Developer",
+  location: "Compostela, Cebu, Philippines",
+  email: "reytabs1993@gmail.com",
+  github: "https://github.com/reytabs93",
+  siteDescription:
+    "Portfolio of Kevin Rey Tabada, a full stack PHP developer with 10 years of experience in Laravel, Vue.js, React and mobile & TV apps.",
+  heroHeadline: ["Hi, I'm Kevin.", "I build full stack apps."],
+  heroSubline:
+    "Full Stack PHP Developer with 10 years of experience across Laravel, Vue.js, React and mobile & TV apps.",
+  summary:
+    "Well-qualified full stack developer familiar with a wide range of programming utilities and languages. Knowledgeable of backend and frontend development requirements. Handles any part of the process with ease. Collaborative team player with excellent technical abilities offering 10 years of related experience.",
+  aboutHeading: "Backend to frontend, handled with ease.",
+  facts: [
+    { value: "10 years", label: "of related experience" },
+    { value: "6 teams", label: "remote full-time and part-time roles since 2015" },
+  ],
+  competencies: [
+    "Code structure & architecture",
+    "Web performance optimization",
+    "Front-end & back-end web development",
+    "Debugging and troubleshooting",
+    "Code review",
+  ],
+  skillGroups: [
+    {
+      title: "Backend",
+      skills: ["PHP", "Laravel Framework", "Laravel Lumen", "Node.js via NestJS", "API Integration", "MySQL", "PostgreSQL"],
+    },
+    {
+      title: "Frontend",
+      skills: ["JavaScript", "TypeScript", "Vue.js", "React.js via Next.js", "jQuery", "HTML", "CSS (Bootstrap & Tailwind CSS)", "WordPress"],
+    },
+    {
+      title: "Mobile & TV",
+      skills: ["React Native", "Apache Cordova", "Amazon Fire TV", "Roku TV", "Apple TV", "Publishing apps (Google Play & App Store)"],
+    },
+    { title: "Workflow", skills: ["GitHub / Bitbucket", "Agile (Jira Kanban)"] },
+  ],
+  jobs: [
+    {
+      company: "Prospark Inc",
+      role: "Full Stack PHP Developer",
+      type: "Remote · Full Time",
+      start: "2018",
+      end: "Present",
+      highlights: [
+        "Developed a Learning Management System using Laravel, jQuery, JavaScript, CSS, HTML and Vue.js.",
+        "Developed a Booking Management System using Laravel, jQuery, JavaScript, CSS, HTML and Vue.js.",
+        "MySQL and PostgreSQL for database management.",
+        "Collaborated on all stages of the systems development lifecycle, from requirement gathering to production releases.",
+        "Participated in software field testing, debugging and troubleshooting; acted as code reviewer.",
+        "Helped develop divisional standards for technology use.",
+      ],
+    },
+    {
+      company: "Lifestream Networks",
+      role: "Web Developer / TV Developer",
+      type: "Remote · Part Time",
+      start: "2021",
+      end: "2022",
+      highlights: [
+        "Developed a social media application with Laravel, PHP, jQuery, JavaScript, CSS, HTML and Vue.js.",
+        "Developed and implemented TV applications for Amazon Fire TV, Apple TV, Roku TV and Smart TV.",
+        "Developed mobile applications and published them on Google Play and the App Store.",
+      ],
+    },
+    {
+      company: "Kalypsotech",
+      role: "Web Developer",
+      type: "Remote · Part Time",
+      start: "2019",
+      end: "2020",
+      highlights: [
+        "Developed a bidding site using Laravel, jQuery, JavaScript, HTML and CSS.",
+        "Deployed tested code to the production server.",
+        "Optimized web applications for speed, scalability and security.",
+      ],
+    },
+    {
+      company: "1ISA Digital",
+      role: "Software Engineer",
+      type: "Remote · Part Time",
+      start: "2017",
+      end: "2019",
+      highlights: [
+        "Built a voucher application and corporate website with PHP Laravel, HTML, CSS and JavaScript.",
+        "Optimized web applications for speed, scalability and security.",
+        "Worked closely with the project manager from planning to deployment.",
+      ],
+    },
+    {
+      company: "Ixbase Incorporated",
+      role: "Software Engineer",
+      type: "",
+      start: "2017",
+      end: "2018",
+      highlights: [
+        "Built an ERP application: Vue.js front end, Laravel back-end API.",
+        "Integrated third-party tool APIs and components.",
+        "Developed scalable, modular, API-centric infrastructures.",
+      ],
+    },
+    {
+      company: "Creative Logik",
+      role: "Web Developer",
+      type: "",
+      start: "2015",
+      end: "2016",
+      highlights: [
+        "Coded websites with HTML, CSS, JavaScript and jQuery, and Laravel for the back end.",
+        "Converted mockups into working web pages using HTML, JavaScript, AJAX and JSON.",
+        "Built front ends with WordPress and handled technical troubleshooting requests.",
+      ],
+    },
+  ],
+  projects: [
+    { name: "Learning Management System", company: "Prospark Inc", tech: ["Laravel", "Vue.js", "jQuery", "MySQL / PostgreSQL"], description: "Full LMS application, from requirements through production releases." },
+    { name: "Booking Management System", company: "Prospark Inc", tech: ["Laravel", "Vue.js", "jQuery", "PostgreSQL"], description: "Booking platform built on the same Laravel and Vue.js stack." },
+    { name: "TV & Mobile Apps", company: "Lifestream Networks", tech: ["Fire TV", "Roku", "Apple TV", "Smart TV"], description: "TV apps plus mobile apps published on Google Play and the App Store." },
+    { name: "Social Media Application", company: "Lifestream Networks", tech: ["Laravel", "PHP", "Vue.js", "MySQL"], description: "Social application built with Laravel, PHP and Vue.js." },
+    { name: "ERP Application", company: "Ixbase Incorporated", tech: ["Vue.js", "Laravel API"], description: "Vue.js front end over a Laravel API with third-party integrations." },
+    { name: "Voucher App & Corporate Website", company: "1ISA Digital", tech: ["Laravel", "HTML/CSS", "JavaScript"], description: "Voucher application and corporate website, planning through deployment." },
+    { name: "Bidding Site", company: "Kalypsotech", tech: ["Laravel", "jQuery"], description: "Bidding website, deployed to production." },
+  ],
+  education: {
+    degree: "Bachelor of Science in Information Technology",
+    school: "University of San Jose Recoletos",
+    years: "2011 – 2015",
+  },
+  copyrightYear: 2026,
+};
