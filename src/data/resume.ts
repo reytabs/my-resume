@@ -214,6 +214,8 @@ export const resume: Resume = {
     { name: "VPN Asia", url: "https://www.vpn.asia/", domain: "vpn.asia", image: "/portfolio/vpn-asia.webp" },
     { name: "Webfitters Client Portal", url: "https://portal.webfitters.com/", domain: "portal.webfitters.com", image: "/portfolio/portal-webfitters.webp" },
     { name: "Van Slumber", url: "https://vanslumber.com/", domain: "vanslumber.com", image: "/portfolio/vanslumber.webp" },
+    { name: "Pahibalo", url: "https://pahibalo.vercel.app/", domain: "pahibalo.vercel.app", image: "/portfolio/pahibalo.webp" },
+    { name: "LendSync", url: "https://lendsync-web.vercel.app/", domain: "lendsync-web.vercel.app", image: "/portfolio/lendsync-web.webp" },
   ],
   copyrightYear: 2026,
 };
