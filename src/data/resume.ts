@@ -95,7 +95,7 @@ export const resume: Resume = {
   ],
   jobs: [
     {
-      company: "Prospark Inc",
+      company: "ProSpark Pte Ltd.",
       role: "Full Stack PHP Developer",
       type: "Remote · Full Time",
       start: "2018",
@@ -188,8 +188,8 @@ export const resume: Resume = {
     },
   ],
   projects: [
-    { name: "Learning Management System", company: "Prospark Inc", tech: ["Laravel", "Vue.js", "jQuery", "MySQL / PostgreSQL"], description: "Full LMS application, from requirements through production releases." },
-    { name: "Booking Management System", company: "Prospark Inc", tech: ["Laravel", "Vue.js", "jQuery", "PostgreSQL"], description: "Booking platform built on the same Laravel and Vue.js stack." },
+    { name: "Learning Management System", company: "ProSpark Pte Ltd.", tech: ["Laravel", "Vue.js", "jQuery", "MySQL / PostgreSQL"], description: "Full LMS application, from requirements through production releases." },
+    { name: "Booking Management System", company: "ProSpark Pte Ltd.", tech: ["Laravel", "Vue.js", "jQuery", "PostgreSQL"], description: "Booking platform built on the same Laravel and Vue.js stack." },
     { name: "TV & Mobile Apps", company: "Lifestream Networks", tech: ["Fire TV", "Roku", "Apple TV", "Smart TV"], description: "TV apps plus mobile apps published on Google Play and the App Store." },
     { name: "Social Media Application", company: "Lifestream Networks", tech: ["Laravel", "PHP", "Vue.js", "MySQL"], description: "Social application built with Laravel, PHP and Vue.js." },
     { name: "ERP Application", company: "Ixbase Incorporated", tech: ["Vue.js", "Laravel API"], description: "Vue.js front end over a Laravel API with third-party integrations." },
