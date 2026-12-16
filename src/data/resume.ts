@@ -114,6 +114,10 @@ export const resume: Resume = {
         "Developed a social media application with Laravel, PHP, jQuery, JavaScript, CSS, HTML and Vue.js.",
         "Developed and implemented TV applications for Amazon Fire TV, Apple TV, Roku TV and Smart TV.",
         "Developed mobile applications and published them on Google Play and the App Store.",
+        "Engineered the social media application's back end with Laravel and PHP, using MySQL for database management and ensuring reliable data handling.",
+        "Crafted responsive, interactive front-end interfaces with Vue.js, jQuery, JavaScript, HTML and CSS, focusing on a consistent user experience across web browsers.",
+        "Delivered applications across web, TV and mobile platforms, applying a shared Laravel, PHP and JavaScript foundation to keep features consistent from implementation through release.",
+        "Handled mobile application releases through to publication on Google Play and the App Store, focusing on store readiness and a smooth release process.",
       ],
     },
     {
@@ -126,6 +130,10 @@ export const resume: Resume = {
         "Developed a bidding site using Laravel, jQuery, JavaScript, HTML and CSS.",
         "Deployed tested code to the production server.",
         "Optimized web applications for speed, scalability and security.",
+        "Built and maintained web applications following provided specifications, focusing on clean, maintainable Laravel code and reliable functionality.",
+        "Developed responsive front-end interfaces for the bidding site with jQuery, JavaScript, HTML and CSS, ensuring a smooth experience across devices.",
+        "Debugged and resolved issues during development, focusing on code quality and stability ahead of each production release.",
+        "Reviewed and refined application code for speed, scalability and security, supporting long-term maintainability of the web applications.",
       ],
     },
     {
