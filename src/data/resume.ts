@@ -203,6 +203,7 @@ export const resume: Resume = {
     years: "2011 – 2015",
   },
   portfolio: [
+    { name: "ProSpark", url: "https://prospark.global/", domain: "prospark.global", image: "/portfolio/prospark.webp" },
     { name: "ProSpark Demo", url: "https://demos2.prospark.global/", domain: "demos2.prospark.global", image: "/portfolio/demos2-prospark.webp" },
     { name: "Bank Sampoerna Digi Learning", url: "https://appdigilearningbss.com/", domain: "appdigilearningbss.com", image: "/portfolio/appdigilearningbss.webp" },
     { name: "Sahabat Digi Learning", url: "https://appdigilearningsahabat.com/", domain: "appdigilearningsahabat.com", image: "/portfolio/appdigilearningsahabat.webp" },
