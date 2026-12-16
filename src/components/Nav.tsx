@@ -5,6 +5,7 @@ const links = [
   { href: "#skills", label: "Skills" },
   { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Work" },
+  { href: "#portfolio", label: "Portfolio" },
 ];
 
 export function Nav() {

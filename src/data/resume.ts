@@ -20,7 +20,15 @@ export interface Project {
   tech: string[];
 }
 
+export interface PortfolioItem {
+  name: string;
+  url: string;
+  domain: string;
+  image: string;
+}
+
 export interface Resume {
+  portfolio: PortfolioItem[];
   name: string;
   firstName: string;
   initials: string;
@@ -194,5 +202,17 @@ export const resume: Resume = {
     school: "University of San Jose Recoletos",
     years: "2011 – 2015",
   },
+  portfolio: [
+    { name: "ProSpark Demo", url: "https://demos2.prospark.global/", domain: "demos2.prospark.global", image: "/portfolio/demos2-prospark.webp" },
+    { name: "Bank Sampoerna Digi Learning", url: "https://appdigilearningbss.com/", domain: "appdigilearningbss.com", image: "/portfolio/appdigilearningbss.webp" },
+    { name: "Sahabat Digi Learning", url: "https://appdigilearningsahabat.com/", domain: "appdigilearningsahabat.com", image: "/portfolio/appdigilearningsahabat.webp" },
+    { name: "SLGFI SPEED", url: "https://www.speedslgfiph.com/", domain: "speedslgfiph.com", image: "/portfolio/speedslgfiph.webp" },
+    { name: "Carrie Academy", url: "https://cai-trainings.com/", domain: "cai-trainings.com", image: "/portfolio/cai-trainings.webp" },
+    { name: "Talentvis", url: "https://talentvis.prospark.global/", domain: "talentvis.prospark.global", image: "/portfolio/talentvis-prospark.webp" },
+    { name: "Telecentre LMS", url: "https://telecentre-lms.com/", domain: "telecentre-lms.com", image: "/portfolio/telecentre-lms.webp" },
+    { name: "VPN Asia", url: "https://www.vpn.asia/", domain: "vpn.asia", image: "/portfolio/vpn-asia.webp" },
+    { name: "Webfitters Client Portal", url: "https://portal.webfitters.com/", domain: "portal.webfitters.com", image: "/portfolio/portal-webfitters.webp" },
+    { name: "Van Slumber", url: "https://vanslumber.com/", domain: "vanslumber.com", image: "/portfolio/vanslumber.webp" },
+  ],
   copyrightYear: 2026,
 };
