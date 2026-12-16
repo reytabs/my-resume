@@ -14,7 +14,7 @@ Personal portfolio for Kevin Rey Tabada, built with Next.js (App Router), TypeSc
 
 All resume content lives in `src/data/resume.ts`. Sections are components in `src/components/`.
 Set `NEXT_PUBLIC_SITE_URL` to the deployed URL so Open Graph links resolve correctly.
-The contact form is mailto-based (no backend).
+The contact form posts to `/api/contact`, which sends the message through SMTP (Mailgun) using the env vars listed in `.env.example` (`SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `CONTACT_TO_EMAIL`).
 
 ## Deployment
 
