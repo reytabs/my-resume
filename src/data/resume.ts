@@ -57,7 +57,7 @@ export const resume: Resume = {
   title: "AI-Assisted Software Developer",
   location: "Compostela, Cebu, Philippines",
   email: "reytabs1993@gmail.com",
-  github: "https://github.com/reytabs93",
+  github: "https://github.com/reytabs",
   siteDescription:
     "Portfolio of Kevin Rey Tabada, an AI-Assisted Software Developer and full stack PHP developer with 10 years of experience in Laravel, Vue.js, React and mobile & TV apps.",
   heroHeadline: ["Hi, I'm Kevin.", "I build full stack apps."],
