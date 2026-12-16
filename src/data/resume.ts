@@ -138,6 +138,10 @@ export const resume: Resume = {
         "Built a voucher application and corporate website with PHP Laravel, HTML, CSS and JavaScript.",
         "Optimized web applications for speed, scalability and security.",
         "Worked closely with the project manager from planning to deployment.",
+        "Designed and engineered multiple banking microsites, focusing on secure data handling, responsive design, and integration with financial service APIs.",
+        "Developed and deployed complete Gift and Voucher online platforms, managing the end-to-end lifecycle from conceptual design and database architecture to final production launch.",
+        "Created scalable Voucher Verification Systems leveraging PHP/Laravel, ensuring rapid and accurate validation across various merchant touchpoints to prevent fraud and maintain operational integrity.",
+        "Provided consulting expertise on data modeling and API design for client projects, ensuring long-term maintainability and high performance for both public-facing and internal tools.",
       ],
     },
     {
